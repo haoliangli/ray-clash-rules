@@ -41,7 +41,6 @@ DOMAIN-SUFFIX,crossref.org
 DOMAIN-SUFFIX,doi.org
 DOMAIN-SUFFIX,easyscholar.cc
 DOMAIN-SUFFIX,edu.cn
-DOMAIN-SUFFIX,elsevier.com
 DOMAIN-SUFFIX,ieee.com
 DOMAIN-SUFFIX,ieee-org.widen.net
 DOMAIN-SUFFIX,ietf.org
@@ -145,7 +144,6 @@ DOMAIN-SUFFIX,bilivideo.com
 DOMAIN-SUFFIX,bytedance.com
 DOMAIN-SUFFIX,cctv.com
 DOMAIN-SUFFIX,chaoxing.com
-DOMAIN-SUFFIX,cn
 DOMAIN-SUFFIX,dianping.com
 DOMAIN-SUFFIX,douban.com
 DOMAIN-SUFFIX,doubanio.com
